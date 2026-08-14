@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BAABS CLEANING | Professional House & Office Cleaning Services</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  
+  <!-- Google Fonts & FontAwesome Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <img src="images/logo.png" alt="BAABS CLEANING Logo" class="logo-img">
+        BAABS CLEANING
+      </a>
+      
+      <div class="menu-toggle" id="mobile-menu">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why-us">Why Us</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#quote" class="btn btn-primary" style="color: white;">Book Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION WITH INSTANT QUOTE FORM -->
+  <section class="hero" id="quote">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <h1>Spotless Homes, <span>Effortless</span> Living.</h1>
+        <p>Professional, vetted, and insured cleaners serving your neighborhood. Experience a Baabs Cleaning service without lifting a finger.</p>
+        
+        <a href="#services" class="btn btn-outline">Explore Our Services</a>
+
+        <div class="hero-badges">
+          <div class="badge-item">
+            <i class="fa-solid fa-shield-halved"></i>
+            <div class="badge-text">
+              <strong>100% Insured</strong>
+              <span>For your peace of mind</span>
+            </div>
+          </div>
+          <div class="badge-item">
+            <i class="fa-solid fa-star"></i>
+            <div class="badge-text">
+              <strong>4.9 / 5.0</strong>
+              <span>Over 2,500+ Reviews</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- INSTANT ESTIMATOR FORM -->
+      <div class="hero-card">
+        <h3>Instant Price Estimator</h3>
+        <form class="calc-form" id="bookingForm">
+          <div class="form-group">
+            <label for="serviceType">Service Type</label>
+            <select id="serviceType" onchange="calculatePrice()">
+              <option value="standard">House Cleaning</option>
+              <option value="deep">Deep Cleaning</option>
+              <option value="move">Shop Cleaning</option>
+              <option value="office">Office Cleaning</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="location">Location</label>
+            <div class="location-input-wrapper">
+              <input type="text" id="location" placeholder="Click to detect your location" readonly>
+              <button type="button" id="locationBtn" class="location-btn" title="Detect my location">
+                <i class="fa-solid fa-location-crosshairs"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Contact Number</label>
+            <div class="phone-input-wrapper">
+              <span class="phone-prefix">+91</span>
+              <input type="tel" id="phone" placeholder="Enter your 10-digit mobile number" maxlength="10" pattern="[0-9]{10}" inputmode="numeric" autocomplete="tel">
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+            Confirm & Schedule
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-header">
+        <span>What We Offer</span>
+        <h2>CLEANING SERVICES TAILORED FOR YOU</h2>
+      </div>
+
+      <div class="services-grid">
+        <!-- Service 1 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fa-solid fa-broom"></i>
+          </div>
+          <h3>House Cleaning</h3>
+          <p>Regular maintenance cleaning for kitchen, living areas, bedrooms, and bathrooms.</p>
+          <ul class="service-features">
+            <li><i class="fa-solid fa-check"></i> Dusting & Vacuuming</li>
+            <li><i class="fa-solid fa-check"></i> Mopping floors</li>
+            <li><i class="fa-solid fa-check"></i> Trash removal</li>
+            <li><i class="fa-solid fa-check"></i> Surface sanitation</li>
+          </ul>
+          <strong></strong>
+        </div>
+
+        <!-- Service 2 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fa-solid fa-pump-soap"></i>
+          </div>
+          <h3>Office Cleaning</h3>
+          <p>Comprehensive, detail-oriented cleaning for homes that haven't been cleaned in 30+ days.</p>
+          <ul class="service-features">
+            <li><i class="fa-solid fa-check"></i> Inside appliances</li>
+            <li><i class="fa-solid fa-check"></i> Baseboards & light switches</li>
+            <li><i class="fa-solid fa-check"></i> Deep bathroom scrub</li>
+            <li><i class="fa-solid fa-check"></i> Window sills</li>
+          </ul>
+          <strong></strong>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fa-solid fa-box-archive"></i>
+          </div>
+          <h3>Shop Cleaning</h3>
+          <p>Ensure you get your deposit back or move into a fresh, sanitized space.</p>
+          <ul class="service-features">
+            <li><i class="fa-solid fa-check"></i> Full dust & grime remova</li>
+            <li><i class="fa-solid fa-check"></i> Oven & fridge interior</li>
+            <li><i class="fa-solid fa-check"></i> Empty cabinet wiping</li>
+            <li><i class="fa-solid fa-check"></i> Disinfection guarantee</li>
+          </ul>
+          <strong></strong>
+        </div>
+        <!-- Service 4 -->
+         <div class="services-grid">
+        <!-- Service 1 -->
+        <div class="service-card">
+          <div class="service-icon">
+            <i class="fa-solid fa-broom"></i>
+          </div>
+          <h3>Deep Cleaning</h3>
+          <p>Regular maintenance cleaning for office spaces, ensuring a productive environment.</p>
+          <ul class="service-features">
+            <li><i class="fa-solid fa-check"></i> Empty cabinet wiping</li>
+            <li><i class="fa-solid fa-check"></i> Mopping floors</li>
+            <li><i class="fa-solid fa-check"></i> Dusting & Vacuuming</li>
+            <li><i class="fa-solid fa-check"></i> Surface sanitation</li>
+          </ul>
+          <strong></strong>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="features" id="why-us">
+    <div class="container">
+      <div class="section-header">
+        <span>Why Choose Us</span>
+        <h2>THE BAABS CLEANING DIFFERENCE</h2>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-id-card"></i></div>
+          <h3>Vetted Professionals</h3>
+          <p>Every cleaner undergoes background checks and in-person training.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-leaf"></i></div>
+          <h3>Eco-Friendly Products</h3>
+          <p>Non-toxic, pet-safe, and eco-friendly cleaning supplies included.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-handshake"></i></div>
+          <h3>100% Guarantee</h3>
+          <p>Not satisfied? We'll return and re-clean the area free of charge.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon"><i class="fa-solid fa-calendar-check"></i></div>
+          <h3>Easy Rescheduling</h3>
+          <p>Manage appointments online seamlessly with 24 hours notice.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="reviews">
+    <div class="container">
+      <div class="section-header">
+        <span>Client Reviews</span>
+        <h2>What Our Customers Say</h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p>"The team showed up right on time and did an incredible job. Coming home to a spotless house after a 60-hour work week is bliss!"</p>
+          <div class="user-info">
+            <div class="avatar">AS</div>
+            <div class="user-details">
+              <h4>Affan Siraj</h4>
+              <span>Homeowner</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p>"Used their move-out cleaning service. Got 100% of my security deposit back from a very picky landlord. Highly recommend baabs cleaning!"</p>
+          <div class="user-info">
+            <div class="avatar">AR</div>
+            <div class="user-details">
+              <h4>Anzil R</h4>
+              <span>Office</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p>"Super easy online booking and transparent pricing. No hidden fees or surprises. The cleaners were polite and very efficient."</p>
+          <div class="user-info">
+            <div class="avatar">BM</div>
+            <div class="user-details">
+              <h4>Badu Mujeeb</h4>
+              <span>Bi-weekly Client</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="#" class="logo" style="color: white;">
+            <img src="images/logo.png" alt="BAABS CLEANING Logo" class="logo-img">
+            BAABS CLEANING
+          </a>
+          <p>Your trusted local partner for premium home and commercial cleaning solutions.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#">House Cleaning</a></li>
+            <li><a href="#">Deep Cleaning</a></li>
+            <li><a href="#">Shop Cleaning</a></li>
+            <li><a href="#">Office Cleaning</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <ul>
+            <li><i class="fa-solid fa-phone"></i> +91 9207053610 , +91 79023 24506</li>
+            <li><i class="fa-solid fa-envelope"></i> baabscleaning@gmail.com</li>
+            <li><i class="fa-solid fa-location-dot"></i> Kerala,Kollam,Sasthamcotta PO: 690521</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 BAABS CLEANING Inc. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SUCCESS POPUP MODAL -->
+  <div class="modal-overlay" id="successModal">
+    <div class="modal-box">
+      <div class="modal-icon">
+        <i class="fa-solid fa-circle-check"></i>
+      </div>
+      <h3>Booking Sent!</h3>
+      <p id="modalMessage">Thank you! Your booking request has been sent to BAABS CLEANING. We will call you shortly to confirm your appointment.</p>
+      <button type="button" class="btn btn-primary" id="modalCloseBtn">OK</button>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT LOGIC -->
+  <script src="script.js"></script>
+</body>
+<body>
+   <form action="https://formsubmit.co/baabscleaning@gmail.com" method="POST">
+     <input type="text" name="serviceType" placeholder="Service Type" required>
+     <input type="text" name="location" placeholder="Location" required>
+     <input type="tel" name="phone" placeholder="Contact Number" required>
+     <button type="submit">Send</button>
+</form>
+</body>
+</html>
