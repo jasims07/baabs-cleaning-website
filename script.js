@@ -191,3 +191,6 @@ locationBtn.addEventListener('click', function(e) {
 locationInput.addEventListener('click', function() {
   detectLocation();
 });
+
+// Download App Button - triggers download of BAABS-Cleaning.apk
+// (buttons are direct links in the HTML; the browser handles the download)
